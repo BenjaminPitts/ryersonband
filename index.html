@@ -2,12 +2,115 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ryersonband</title>
+    <title>RYERSON | Melodic Punk Band from Denver, CO</title>
+    <meta name="description" content="RYERSON is a melodic punk band from Denver, Colorado, featuring Ben Pitts, Sean Merrell, and Brian Polk." />
+    <link rel="canonical" href="https://ryersonband.com/" />
+    <link rel="icon" type="image/png" href="/images/logo/favicon.png" sizes="563x563" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RYERSON" />
+    <meta property="og:title" content="RYERSON | Melodic Punk Band from Denver, CO" />
+    <meta property="og:description" content="RYERSON is a melodic punk band from Denver, Colorado, featuring Ben Pitts, Sean Merrell, and Brian Polk." />
+    <meta property="og:url" content="https://ryersonband.com/" />
+    <meta property="og:image" content="https://ryersonband.com/images/social-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="768" />
+    <meta property="og:image:height" content="960" />
+    <meta property="og:image:alt" content="Black-and-white portrait of the three members of RYERSON" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="RYERSON | Melodic Punk Band from Denver, CO" />
+    <meta name="twitter:description" content="RYERSON is a melodic punk band from Denver, Colorado, featuring Ben Pitts, Sean Merrell, and Brian Polk." />
+    <meta name="twitter:image" content="https://ryersonband.com/images/social-preview.jpg" />
+    <meta name="twitter:image:alt" content="Black-and-white portrait of the three members of RYERSON" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MusicGroup",
+        "@id": "https://ryersonband.com/#band",
+        "name": "RYERSON",
+        "genre": "Melodic punk",
+        "foundingDate": "2026",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Denver, Colorado, United States",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Denver",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          }
+        },
+        "url": "https://ryersonband.com/",
+        "image": "https://ryersonband.com/images/social-preview.jpg",
+        "member": [
+          { "@type": "Person", "name": "Ben Pitts" },
+          { "@type": "Person", "name": "Sean Merrell" },
+          { "@type": "Person", "name": "Brian Polk" }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/ryerson_band/",
+          "https://www.facebook.com/ryersonband",
+          "https://ryersonband.bandcamp.com/"
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <header class="site-header">
+        <h1>
+          <img class="logo" src="/images/logo/ryerson-banner.png" alt="RYERSON" width="1536" height="768" fetchpriority="high" />
+          <span class="identity-description">Melodic punk from Denver, Colorado.</span>
+        </h1>
+      </header>
+
+      <main id="main">
+        <section class="about" id="about" aria-label="About RYERSON">
+          <img class="band-photo" src="/images/photos/ryerson-promo.webp" alt="Black-and-white portrait of the three members of RYERSON" width="768" height="960" decoding="async" />
+          <div class="about-copy">
+            <p>Formed in Denver, CO in 2026, RYERSON is a three-piece melodic punk band featuring Ben Pitts (guitar/vocals), Sean Merrell (bass/vocals), and Brian Polk (drums).</p>
+            <p>Drawing inspiration from the punk, emo, and post-hardcore bands of the late '90s and early 2000s, RYERSON combines fast drumming with melodic guitars, vocal harmonies, and emotionally charged lyrics. For fans of Jawbreaker, Propagandhi, Hot Water Music, Lifetime, and HUM.</p>
+            <p>After spending much of 2026 writing and refining a collection of songs, the band will enter the studio in March 2027 to record its debut full-length album.</p>
+          </div>
+        </section>
+
+        <section class="shows" id="shows" aria-labelledby="shows-title">
+          <h2 id="shows-title">Upcoming shows</h2>
+          <div class="show-list">
+            <!-- Duplicate this article to add a show. Optional flyer and event link examples are in the README. -->
+            <article class="show">
+              <p class="show-date"><time datetime="2027-01-29">Friday, January 29, 2027</time></p>
+              <div class="show-details">
+                <h3>Poison Pit <span> in Denver, CO</span></h3>
+                <p>608 E 13th Ave, Denver, CO</p>
+                <p>Doors 7 p.m. · Show 8 p.m. · $12/$15 · 21+</p>
+                <p class="show-support">With Joy Subtraction and Ralph's Freak Accident (CA)</p>
+                <img class="show-flyer" src="/images/flyers/1-29-27.webp" alt="Orange illustrated flyer for Joy Subtraction, the Freak Accident, and RYERSON at Poison Pit, 608 E 13th Ave, Denver. Doors at 7 p.m., show at 8 p.m.; 21+; $12/$15." width="768" height="960" loading="lazy" decoding="async" />
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Add the photo gallery here when photographs are available; see README. -->
+
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Find us</h2>
+          <ul class="contact-links">
+            <li><a href="https://www.instagram.com/ryerson_band/" target="_blank" rel="noopener noreferrer">Instagram<span class="link-note"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.facebook.com/ryersonband" target="_blank" rel="noopener noreferrer">Facebook<span class="link-note"> (opens in a new tab)</span></a></li>
+            <li><a href="https://ryersonband.bandcamp.com/" target="_blank" rel="noopener noreferrer">Bandcamp<span class="link-note"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:ryersonbandcontact@gmail.com">Email</a></li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© 2026 RYERSON</p>
+        <a href="mailto:ryersonbandcontact@gmail.com">ryersonbandcontact@gmail.com</a>
+      </footer>
+    </div>
   </body>
 </html>
